@@ -97,3 +97,5 @@ Use [references/reader-test.md](references/reader-test.md) for prompts, the scor
 - No claim, number, owner, or date is unsupported or invented.
 - The task reader can answer the core questions from the document alone.
 - The user has the file path and a short list of what changed in the final pass.
+
+> Adapted from Anthropic's `doc-coauthoring` skill (Apache-2.0). See the repository `NOTICE.md` for attribution and the list of changes.

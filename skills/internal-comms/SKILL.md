@@ -63,3 +63,5 @@ Read one reference, not the whole set. If the request straddles two types, choos
 - Is confidential or unannounced information excluded?
 
 If the draft still reads like a press release, run `humanizer` on it before sending.
+
+> Adapted from Anthropic's `internal-comms` skill (Apache-2.0). See the repository `NOTICE.md` for attribution and the list of changes.
